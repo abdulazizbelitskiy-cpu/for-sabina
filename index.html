@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Для Сабины ❤️</title>
+  <!-- Подключение романтического шрифта для надписи Sabina и основного шрифта -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Фон с плавающими эстетичными сердечками -->
+  <div class="hearts-container" id="heartsContainer"></div>
+
+  <!-- Карточка опроса -->
+  <div class="card" id="quizCard">
+    <div id="questionContainer">
+      <h2 id="questionText">Вопрос...</h2>
+      <div class="options-container" id="optionsContainer">
+        <!-- Кнопки создаются динамически через JS -->
+      </div>
+    </div>
+
+    <!-- Финальный блок -->
+    <div id="finalContainer" class="hidden">
+      <img id="catImg" src="" alt="Котик" class="cat-img">
+      <h2 id="finalMessage"></h2>
+      
+      <!-- Форма для ответа при выборе "Нет" -->
+      <form id="reasonForm" class="hidden">
+        <textarea id="reasonText" placeholder="Напиши почему..." required></textarea>
+        <button type="submit" class="btn btn-submit">Отправить ❤️</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
